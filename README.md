@@ -1,5 +1,11 @@
 # Terrain Loom
 
+<!-- CDL brand -->
+<a href="https://djshellshoxxx.github.io/circuitdriftlabs/"><img src="cdl-mark.svg" alt="Circuit Drift Labs" width="48" height="48"></a>
+
+[Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/) · [All projects](https://djshellshoxxx.github.io/circuitdriftlabs/#projects) · [Branding guide](CDL_BRANDING.md)
+<!-- /CDL brand -->
+
 Terrain Loom is an experimental browser synthesizer from Circuit Drift Labs. Each voice scans a two-dimensional mathematical sound terrain; the player changes the terrain itself rather than only choosing a conventional oscillator waveform.
 
 ## Play
